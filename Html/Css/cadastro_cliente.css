@@ -1,0 +1,104 @@
+:root {
+    --gama-verde-escuro: #005a2b;
+    --gama-verde-principal: #007a33;
+    --gama-verde-claro: #e8f5e9;
+    --gama-amarelo: #ffcc00;
+    --gama-branco: #ffffff;
+    --gama-cinza-fundo: #f4f7f5;
+}
+
+body {
+    background-color: var(--gama-cinza-fundo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho com as cores do Gama */
+.header-gama {
+    background-color: var(--gama-verde-principal);
+    border-bottom: 4px solid var(--gama-amarelo);
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--gama-amarelo);
+}
+
+.titulo-marca {
+    color: var(--gama-branco);
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.header-gama .nav-link {
+    color: var(--gama-branco);
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    border-radius: 6px;
+}
+
+.header-gama .nav-link:hover {
+    color: var(--gama-amarelo);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Cartão do Formulário */
+.card-gama {
+    width: 100%;
+    max-width: 720px;
+    border: none;
+    border-top: 5px solid var(--gama-verde-principal);
+    border-radius: 12px;
+    background-color: var(--gama-branco);
+}
+
+.texto-verde-gama {
+    color: var(--gama-verde-escuro);
+}
+
+.icone-destaque {
+    width: 65px;
+    height: 65px;
+    background-color: var(--gama-verde-claro);
+    color: var(--gama-verde-principal);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--gama-amarelo);
+}
+
+/* Campos, Links e Botões */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--gama-verde-principal);
+    box-shadow: 0 0 0 0.25rem rgba(0, 122, 51, 0.25);
+}
+
+.link-gama {
+    color: var(--gama-verde-principal);
+    transition: color 0.2s;
+}
+
+.link-gama:hover {
+    color: var(--gama-verde-escuro);
+    text-decoration: underline !important;
+}
+
+.btn-gama {
+    background-color: var(--gama-verde-principal);
+    color: var(--gama-branco);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-gama:hover {
+    background-color: var(--gama-verde-escuro);
+    color: var(--gama-amarelo);
+    transform: translateY(-1px);
+}
